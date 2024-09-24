@@ -76,3 +76,42 @@ Graurheindorfer Straße 198
 
 Es wird empfohlen, die Unterlagen per Post mit einem Nachweis (z.B. Einschreiben) zu versenden. Zudem ist es ratsam, sich vorab auf der Website des Bundeswahlleiters zu informieren oder direkt beim Büro anzufragen, ob alle notwendigen Unterlagen vollständig sind. Hier die Website für weitere Informationen: www.bundeswahlleiter.de.
 
+### Frage:
+
+Welche Unterlagen soll man an den Bundeswahlleiter nach der Gründerversammlung senden?
+
+### Antwort:
+
+Nach der Gründungsversammlung einer Partei müssen die folgenden Unterlagen beim Bundeswahlleiter eingereicht werden, um die Partei offiziell registrieren zu lassen und sie als Partei anzuerkennen:
+
+1. Satzung der Partei:
+
+Die schriftliche Satzung, die die organisatorische Struktur der Partei sowie die inneren Abläufe regelt. Sie muss von den Gründungsmitgliedern verabschiedet und vom Vorstand unterzeichnet sein.
+
+2. Parteiprogramm:
+
+Das schriftlich festgelegte Parteiprogramm, das die politischen Ziele und die ideologischen Grundsätze der Partei beschreibt. Auch dieses muss von den Gründungsmitgliedern beschlossen worden sein.
+
+3. Protokoll der Gründungsversammlung:
+
+Ein detailliertes Protokoll der Gründungsversammlung, das den Ablauf der Versammlung dokumentiert. Es sollte enthalten:
+Datum und Ort der Versammlung
+Liste der anwesenden Gründungsmitglieder
+Tagesordnungspunkte
+Beschluss der Satzung und des Parteiprogramms
+Wahl des Vorstands (mit Namen und Funktionen der gewählten Personen)
+Das Protokoll sollte von der Versammlungsleitung (Versammlungsleiter und Protokollführer) unterzeichnet sein.
+
+4. Vorstandsliste:
+
+Eine Liste des gewählten Vorstands mit den vollständigen Namen, Anschriften und Funktionen der Vorstandsmitglieder.
+
+5. Nachweis über die Ernsthaftigkeit:
+
+Um die Ernsthaftigkeit der Parteigründung nachzuweisen, sollte eine Liste mit einer ausreichenden Anzahl an Mitgliedern (einschließlich deren Anschriften) beigelegt werden. Es gibt keine festgelegte Mindestanzahl, aber es sollte deutlich werden, dass es sich nicht um eine "Eintagsfliegen-Partei" handelt.
+
+6. Beteiligungsanzeige (falls Teilnahme an einer Wahl geplant):
+
+Wenn die neue Partei an einer bevorstehenden Bundestags- oder Europawahl teilnehmen möchte, muss eine formelle Beteiligungsanzeige eingereicht werden. Diese muss spätestens am 97. Tag vor der Wahl eingereicht werden.
+
+Es ist ratsam, alle Dokumente sorgfältig und vollständig zusammenzustellen und bei Fragen den Bundeswahlleiter direkt zu kontaktieren, um sicherzustellen, dass keine wichtigen Unterlagen fehlen.
